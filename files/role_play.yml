@@ -1,0 +1,7 @@
+---
+- name: Use my role
+  hosts: localhost
+  connection: local
+  collections: netology.my_module
+  roles:
+    - create_file

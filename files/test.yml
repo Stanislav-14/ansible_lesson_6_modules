@@ -1,0 +1,10 @@
+---
+- name: Test module
+  hosts: localhost
+  connection: local
+  collections: netology.my_module
+  tasks:
+    - name: Create file
+      my_own_module:
+        path: /tmp/test2.txt
+        content: "Hello, it is my module"
